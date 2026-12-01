@@ -1,0 +1,4 @@
+# Local pipeline dependencies.
+# FFmpeg must be installed separately (system package or official build).
+yt-dlp>=2024.8.0
+faster-whisper>=1.1.0

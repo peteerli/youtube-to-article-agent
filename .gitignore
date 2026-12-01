@@ -1,0 +1,35 @@
+# Virtualenv and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Pipeline outputs (media is often copyrighted; do not commit by default)
+runs/
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+
+# OS
+.DS_Store
+Thumbs.db
